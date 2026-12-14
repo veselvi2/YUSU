@@ -11,7 +11,8 @@ určuje sucho pomocí anomálie půdní vlhkosti (SMA).
 
 | model | RMSE [m³/m³] | MAE [m³/m³] | R² |
 |---|---|---|---|
-| lineární regrese | 0,0200 | – | 0,90 |
+| lineární regrese | 0,0200 | 0,0154 | 0,90 |
+| Random Forest (výchozí parametry) | 0,0070 | 0,0046 | 0,987 |
 | Random Forest (vyladěný) | **0,0063** | **0,0041** | **0,990** |
 
 * Výsledky jsou na testovacích bodech; data se dělí prostorově, podle bodů mřížky.
